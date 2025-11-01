@@ -1,0 +1,8 @@
+unsloth==2024.8
+torch==2.1.0+cu118
+transformers==4.36.2
+datasets==2.18.0
+tokenizers==0.15.1
+peft==0.7.1
+accelerate==0.25.0
+bitsandbytes==0.42.0
